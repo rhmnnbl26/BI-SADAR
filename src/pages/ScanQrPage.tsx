@@ -189,9 +189,8 @@ export const ScanQrPage: React.FC = () => {
               ref={videoRef}
               playsInline
               muted
-              className={`h-full w-full object-cover ${
-                cameraActive ? 'block' : 'hidden'
-              }`}
+              className={`h-full w-full object-cover ${cameraActive ? 'block' : 'hidden'
+                }`}
             />
 
             {cameraActive ? (

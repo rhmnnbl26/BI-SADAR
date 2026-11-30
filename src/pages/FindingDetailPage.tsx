@@ -75,14 +75,14 @@ export const FindingDetailPage: React.FC<{ findingId: string }> = ({
       maintenancePayload:
         selectedAction === 'create_maintenance'
           ? {
-              maintenance_type: mntType,
-              planned_date: mntDate,
-              work_description:
-                mntDesc.trim() || `Tindak lanjut ${finding.finding_number}: ${finding.description}`,
-              status: 'Terjadwal',
-              actual_date: null,
-              result_note: null,
-            }
+            maintenance_type: mntType,
+            planned_date: mntDate,
+            work_description:
+              mntDesc.trim() || `Tindak lanjut ${finding.finding_number}: ${finding.description}`,
+            status: 'Terjadwal',
+            actual_date: null,
+            result_note: null,
+          }
           : undefined,
     });
 
@@ -258,11 +258,10 @@ export const FindingDetailPage: React.FC<{ findingId: string }> = ({
                         setSelectedAction(opt.id);
                         setActionError(null);
                       }}
-                      className={`flex w-full min-h-[42px] items-center gap-2.5 rounded-lg border px-3.5 py-2 text-left text-xs font-semibold transition-colors duration-150 ${
-                        selectedAction === opt.id
+                      className={`flex w-full min-h-[42px] items-center gap-2.5 rounded-lg border px-3.5 py-2 text-left text-xs font-semibold transition-colors duration-150 ${selectedAction === opt.id
                           ? 'border-brand-primary bg-brand-tint text-brand-navy'
                           : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
-                      }`}
+                        }`}
                     >
                       {opt.icon}
                       {opt.label}
